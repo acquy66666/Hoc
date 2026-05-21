@@ -1,0 +1,473 @@
+# TỔNG HỢP KIẾN THỨC
+# MÔN: TÀI CHÍNH DOANH NGHIỆP
+## Giáo trình: PGS.TS. Vũ Duy Hào – TS. Trần Minh Tuấn
+## Trường Đại học Kinh tế Quốc dân (NEU)
+# CHƯƠNG 1: TỔNG QUAN TÀI CHÍNH DOANH NGHIỆP
+## 1. Khái niệm và bản chất tài chính doanh nghiệp
+### 1.1. Khái niệm doanh nghiệp
+- **Dưới góc độ pháp lý:** Doanh nghiệp là tổ chức kinh tế có tên riêng, có tài sản, có trụ sở giao dịch ổn định, được đăng ký kinh doanh theo quy định của pháp luật nhằm mục đích thực hiện các hoạt động kinh doanh.
+- **Xét về mặt kinh tế:** Doanh nghiệp là một tổ chức kinh tế thực hiện các hoạt động sản xuất, cung ứng hàng hóa cho người tiêu dùng qua thị trường nhằm mục đích sinh lời.
+### 1.2. Hoạt động tài chính doanh nghiệp
+Quá trình hoạt động của doanh nghiệp cũng là quá trình **tạo lập, phân phối và sử dụng các quỹ tiền tệ**, qua đó phát sinh các dòng tiền vào và dòng tiền ra:
+- Doanh nghiệp sản xuất: **T → H → SX → H' → T'**
+- Doanh nghiệp thương mại: **T → H → T'**
+### 1.3. Khái niệm tài chính doanh nghiệp
+### 1.4. Các quan hệ tài chính của doanh nghiệp
+1. **Quan hệ với Nhà nước:** Nộp thuế, nhận vốn từ ngân sách (đối với DNNN).
+2. **Quan hệ với các chủ thể kinh tế khác:** Thanh toán mua bán hàng hóa, vay vốn ngân hàng, trả lãi, trả cổ tức.
+3. **Quan hệ nội bộ doanh nghiệp:** Phân phối thu nhập cho người lao động (lương, thưởng), tạm ứng, thanh toán nội bộ.
+## 2. Nội dung tài chính doanh nghiệp
+| STT | Nội dung | Mô tả |
+|-----|----------|-------|
+| 1 | Đánh giá, lựa chọn dự án đầu tư | Cân nhắc chi phí, rủi ro, khả năng sinh lời |
+| 2 | Xác định nhu cầu và huy động vốn | Xác định cần bao nhiêu vốn và lấy từ đâu |
+| 3 | Sử dụng vốn hiệu quả | Huy động tối đa vốn vào SXKD, đảm bảo thanh toán |
+| 4 | Phân phối lợi nhuận | Trích lập và sử dụng các quỹ doanh nghiệp |
+| 5 | Kiểm soát hoạt động | Kiểm tra thường xuyên qua các chỉ tiêu tài chính |
+| 6 | Dự báo và kế hoạch hóa tài chính | Lập kế hoạch, điều chỉnh theo biến động thị trường |
+## 3. Chức năng tài chính doanh nghiệp
+### 3.1. Chức năng phân phối
+Phân phối thu nhập bằng tiền của doanh nghiệp theo thứ tự:
+- Bù đắp chi phí tư liệu lao động, đối tượng lao động đã bỏ ra
+- Trả lương cho người lao động
+- Thực hiện nghĩa vụ với Nhà nước (nộp thuế)
+- Phần còn lại: hình thành các quỹ doanh nghiệp, trả cổ tức, tái đầu tư
+### 3.2. Chức năng giám đốc (kiểm tra)
+- Giám sát, dự báo tính hiệu quả của quá trình phân phối
+- Kiểm soát qua: tỷ trọng cơ cấu nguồn vốn, tính toán chi phí giá thành, thanh toán công nợ, chấp hành kỷ luật tài chính
+- Đặc điểm: **toàn diện và thường xuyên** suốt quá trình SXKD
+### 3.3. Mối quan hệ giữa hai chức năng
+Hai chức năng có mối quan hệ hữu cơ, mật thiết — phân phối tốt tạo nền tảng cho giám đốc tốt và ngược lại.
+## 4. Vai trò của tài chính doanh nghiệp
+1. **Huy động và đảm bảo vốn kịp thời:** Xác định chính xác nhu cầu vốn, khai thác các kênh huy động vốn hiệu quả.
+2. **Sử dụng vốn tiết kiệm và hiệu quả:** Buộc doanh nghiệp phải tối ưu hóa sử dụng vốn trong nền kinh tế thị trường cạnh tranh.
+3. **Giám sát hoạt động SXKD:** Tài chính là "tấm gương" phản ánh trung thực mọi hoạt động kinh doanh qua các chỉ tiêu tài chính.
+## 5. Các nhân tố ảnh hưởng đến tổ chức tài chính doanh nghiệp
+### 5.1. Hình thức pháp lý tổ chức doanh nghiệp
+Các loại hình DN ở Việt Nam: DNNN, HTX, CTCP, TNHH 2 thành viên trở lên, TNHH 1 thành viên, DNTN, Công ty hợp danh, DN có vốn FDI.
+Ảnh hưởng đến:
+- Cách thức tạo lập và huy động vốn
+- Quyền chuyển nhượng hoặc rút vốn
+- Trách nhiệm đối với khoản nợ
+- Phân chia lợi nhuận sau thuế
+### 5.2. Đặc điểm kinh tế kỹ thuật của ngành kinh doanh
+- **Tính chất ngành:** Ảnh hưởng đến cơ cấu tài sản, cơ cấu chi phí, tốc độ chu chuyển vốn, rủi ro kinh doanh, cơ cấu nguồn vốn.
+- **Tính thời vụ và chu kỳ SXKD:** Ảnh hưởng đến nhu cầu vốn lưu động và sự cân đối thu-chi tiền tệ giữa các thời kỳ.
+### 5.3. Môi trường kinh doanh
+- Môi trường pháp lý (hệ thống luật pháp, chính sách thuế)
+- Môi trường kinh tế (lãi suất, lạm phát, tăng trưởng GDP)
+- Môi trường cạnh tranh (cấu trúc ngành, đối thủ cạnh tranh)
+### 5.4. Chiến lược phát triển của doanh nghiệp
+- Doanh nghiệp tăng trưởng nhanh cần nhiều vốn hơn
+- Chiến lược đa dạng hóa hay chuyên môn hóa ảnh hưởng đến cơ cấu đầu tư
+## 6. Mục tiêu của quản trị tài chính doanh nghiệp
+- **Tối đa hóa lợi nhuận** (mục tiêu ngắn hạn)
+- **Tối đa hóa giá trị doanh nghiệp** (mục tiêu dài hạn — được coi là mục tiêu cơ bản nhất)
+- Đảm bảo khả năng thanh toán, cân bằng tài chính
+- Tối đa hóa lợi ích cho chủ sở hữu
+---
+# CHƯƠNG 2: QUẢN TRỊ DOANH THU, CHI PHÍ VÀ LỢI NHUẬN CỦA DOANH NGHIỆP
+## 1. Doanh thu của doanh nghiệp
+### 1.1. Khái niệm
+### 1.2. Phân loại doanh thu
+**A. Doanh thu từ hoạt động kinh doanh (doanh thu thuần)**
+- Doanh thu bán hàng và cung cấp dịch vụ
+- Trừ đi: Chiết khấu thương mại, giảm giá hàng bán, hàng bán bị trả lại, thuế GTGT (phương pháp trực tiếp), thuế tiêu thụ đặc biệt, thuế xuất khẩu
+**Công thức:**
+Doanh thu thuần = Doanh thu bán hàng - Các khoản giảm trừ doanh thu
+**B. Doanh thu từ hoạt động tài chính**
+- Thu lãi tiền gửi, lãi cho vay
+- Cổ tức, lợi nhuận được chia
+- Thu từ hoạt động đầu tư tài chính
+- Thu từ chênh lệch tỷ giá ngoại tệ
+**C. Thu nhập khác**
+- Thu từ thanh lý, nhượng bán tài sản
+- Thu từ tiền phạt vi phạm hợp đồng
+- Thu từ các hoạt động ngoài thông thường
+### 1.3. Các nhân tố ảnh hưởng đến doanh thu
+- **Nhân tố khách quan:** Giá cả thị trường, cung cầu, chính sách thuế, điều kiện tự nhiên
+- **Nhân tố chủ quan:** Chất lượng sản phẩm, giá bán, phương thức bán hàng, marketing, phương thức thanh toán, chiết khấu
+### 1.4. Biện pháp tăng doanh thu
+- Mở rộng thị trường, đa dạng hóa sản phẩm
+- Nâng cao chất lượng sản phẩm
+- Áp dụng chính sách giá linh hoạt
+- Tăng cường hoạt động xúc tiến bán hàng
+- Đổi mới phương thức thanh toán
+## 2. Chi phí của doanh nghiệp
+### 2.1. Khái niệm và bản chất
+**Phân biệt Chi phí và Giá thành:**
+- **Chi phí** gắn với một thời kỳ (kỳ kế toán)
+- **Giá thành** gắn với một đối tượng cụ thể (sản phẩm, công việc hoàn thành)
+### 2.2. Phân loại chi phí
+**A. Theo nội dung kinh tế (yếu tố chi phí):**
+1. Chi phí nguyên liệu, vật liệu
+2. Chi phí nhiên liệu, động lực
+3. Chi phí khấu hao tài sản cố định
+4. Chi phí tiền lương và các khoản phụ cấp
+5. Chi phí dịch vụ mua ngoài
+6. Chi phí bằng tiền khác
+**B. Theo công dụng (khoản mục giá thành):**
+1. Nguyên vật liệu trực tiếp
+2. Nhân công trực tiếp
+3. Chi phí sản xuất chung
+4. Chi phí bán hàng
+5. Chi phí quản lý doanh nghiệp
+**C. Theo mối quan hệ với khối lượng sản xuất:**
+- **Biến phí (Variable Cost - VC):** Thay đổi theo sản lượng (NVL trực tiếp, nhân công trực tiếp...)
+- **Định phí (Fixed Cost - FC):** Không thay đổi theo sản lượng trong một phạm vi nhất định (khấu hao, tiền thuê nhà...)
+- **Chi phí hỗn hợp:** Vừa có tính chất biến phí vừa có tính chất định phí
+**D. Theo khả năng quy nạp vào đối tượng:**
+- Chi phí trực tiếp
+- Chi phí gián tiếp
+### 2.3. Giá thành sản phẩm
+**Khái niệm:** Giá thành sản phẩm là biểu hiện bằng tiền của toàn bộ chi phí mà doanh nghiệp bỏ ra để hoàn thành việc sản xuất và tiêu thụ một loại sản phẩm nhất định.
+**Phân loại giá thành:**
+- Giá thành sản xuất (giá thành công xưởng) = NVL trực tiếp + Nhân công trực tiếp + Chi phí SX chung
+- Giá thành tiêu thụ (giá thành toàn bộ) = Giá thành SX + Chi phí bán hàng + Chi phí QLDN
+### 2.4. Phân tích điểm hòa vốn (Break-even Point)
+**Công thức:**
+Sản lượng hòa vốn (Q*) = FC / (P - AVC)
+                        = FC / Số dư đảm phí đơn vị
+Doanh thu hòa vốn = FC / Tỷ lệ số dư đảm phí
+Trong đó:
+- FC: Tổng định phí
+- P: Giá bán đơn vị
+- AVC: Biến phí đơn vị
+- (P - AVC): Số dư đảm phí đơn vị (Contribution Margin)
+**Ý nghĩa phân tích điểm hòa vốn:**
+- Xác định mức sản lượng/doanh thu tối thiểu để không lỗ
+- Lập kế hoạch sản xuất kinh doanh
+- Đánh giá rủi ro kinh doanh
+## 3. Lợi nhuận của doanh nghiệp
+### 3.1. Khái niệm và vai trò
+**Vai trò:**
+- Là thước đo hiệu quả SXKD
+- Là nguồn tích lũy để tái đầu tư mở rộng
+- Là nguồn để thực hiện nghĩa vụ với Nhà nước
+- Là cơ sở để phân phối thu nhập cho người lao động
+### 3.2. Xác định lợi nhuận
+**Công thức tổng quát:**
+Lợi nhuận trước thuế = Doanh thu thuần + Doanh thu tài chính + Thu nhập khác
+                     - (Giá vốn hàng bán + Chi phí bán hàng + Chi phí QLDN
+                       + Chi phí tài chính + Chi phí khác)
+Lợi nhuận sau thuế = Lợi nhuận trước thuế - Thuế Thu nhập doanh nghiệp
+**Thuế Thu nhập doanh nghiệp (TNDN):**
+- Thuế suất phổ thông hiện hành: 20%
+- Một số trường hợp ưu đãi thuế: doanh nghiệp trong khu công nghiệp, lĩnh vực khuyến khích đầu tư...
+### 3.3. Phân phối lợi nhuận sau thuế
+Thứ tự phân phối lợi nhuận sau thuế:
+1. Bù lỗ năm trước (nếu có)
+2. Trích Quỹ phát triển sản xuất (tái đầu tư)
+3. Trích Quỹ dự phòng tài chính
+4. Trích Quỹ khen thưởng, phúc lợi
+5. Phần còn lại chia cho chủ sở hữu (cổ tức)
+### 3.4. Các chỉ tiêu đánh giá lợi nhuận
+| Chỉ tiêu | Công thức | Ý nghĩa |
+|----------|-----------|---------|
+| Tỷ suất lợi nhuận trên doanh thu (ROS) | Lợi nhuận / Doanh thu × 100% | Cứ 100đ doanh thu tạo ra bao nhiêu đồng LN |
+| Tỷ suất lợi nhuận trên vốn (ROA) | Lợi nhuận / Tổng tài sản × 100% | Hiệu quả sử dụng toàn bộ tài sản |
+| Tỷ suất lợi nhuận trên vốn CSH (ROE) | Lợi nhuận / Vốn CSH × 100% | Hiệu quả sử dụng vốn chủ sở hữu |
+### 3.5. Đòn bẩy kinh doanh và đòn bẩy tài chính
+**Đòn bẩy kinh doanh (DOL - Degree of Operating Leverage):**
+DOL = % thay đổi EBIT / % thay đổi Doanh thu
+    = Tổng số dư đảm phí / EBIT
+- DOL cao → rủi ro kinh doanh cao (định phí lớn)
+**Đòn bẩy tài chính (DFL - Degree of Financial Leverage):**
+DFL = % thay đổi EPS / % thay đổi EBIT
+    = EBIT / (EBIT - Lãi vay)
+- DFL cao → rủi ro tài chính cao (nợ vay nhiều)
+**Đòn bẩy tổng hợp (DTL):**
+DTL = DOL × DFL
+---
+# CHƯƠNG 3: BÁO CÁO TÀI CHÍNH CỦA DOANH NGHIỆP
+## 1. Tổng quan về báo cáo tài chính
+### 1.1. Khái niệm và mục đích
+**Mục đích:** Cung cấp thông tin hữu ích cho các đối tượng sử dụng (nhà quản lý, nhà đầu tư, chủ nợ, cơ quan thuế, ...) để ra quyết định.
+### 1.2. Đối tượng sử dụng BCTC
+- **Bên trong:** Hội đồng quản trị, Ban giám đốc, Nhà quản lý các cấp
+- **Bên ngoài:** Nhà đầu tư (cổ đông), Chủ nợ (ngân hàng), Cơ quan thuế, Cơ quan thống kê, Khách hàng, Nhà cung cấp
+## 2. Hệ thống báo cáo tài chính
+Theo quy định hiện hành (Thông tư 200/2014/TT-BTC và VAS), hệ thống BCTC gồm 4 báo cáo bắt buộc:
+### 2.1. Bảng cân đối kế toán (Balance Sheet)
+**Khái niệm:** Phản ánh toàn bộ giá trị tài sản và nguồn vốn hình thành tài sản của doanh nghiệp tại một thời điểm nhất định.
+**Nguyên tắc cơ bản:**
+TỔNG TÀI SẢN = TỔNG NGUỒN VỐN
+             = Nợ phải trả + Vốn chủ sở hữu
+**Cấu trúc:**
+| TÀI SẢN | NGUỒN VỐN |
+|---------|-----------|
+| **A. TÀI SẢN NGẮN HẠN** | **A. NỢ PHẢI TRẢ** |
+| I. Tiền và tương đương tiền | I. Nợ ngắn hạn |
+| II. Đầu tư tài chính ngắn hạn | II. Nợ dài hạn |
+| III. Các khoản phải thu ngắn hạn | **B. VỐN CHỦ SỞ HỮU** |
+| IV. Hàng tồn kho | I. Vốn góp của chủ sở hữu |
+| V. Tài sản ngắn hạn khác | II. Thặng dư vốn cổ phần |
+| **B. TÀI SẢN DÀI HẠN** | III. Lợi nhuận chưa phân phối |
+| I. TSCĐ hữu hình | IV. Các quỹ |
+| II. TSCĐ vô hình | |
+| III. Tài sản dở dang dài hạn | |
+| IV. Đầu tư tài chính dài hạn | |
+| **TỔNG CỘNG TÀI SẢN** | **TỔNG CỘNG NGUỒN VỐN** |
+### 2.2. Báo cáo kết quả hoạt động kinh doanh (Income Statement)
+**Khái niệm:** Phản ánh tình hình và kết quả HĐKD của doanh nghiệp trong một kỳ kế toán.
+**Kết cấu chính:**
+Doanh thu bán hàng và cung cấp dịch vụ
+- Các khoản giảm trừ doanh thu
+= Doanh thu thuần (Net Revenue)
+- Giá vốn hàng bán (COGS)
+= Lợi nhuận gộp (Gross Profit)
+- Chi phí bán hàng
+- Chi phí QLDN
++ Doanh thu tài chính
+- Chi phí tài chính (trong đó: Lãi vay)
+= Lợi nhuận thuần từ HĐKD (EBIT)
++ Thu nhập khác
+- Chi phí khác
+= Lợi nhuận trước thuế (EBT)
+- Thuế TNDN
+= Lợi nhuận sau thuế (EAT / Net Income)
+**Các chỉ tiêu quan trọng:**
+- **EBITDA** = EBIT + Khấu hao: Đo lường khả năng tạo tiền từ hoạt động kinh doanh
+- **EPS (Thu nhập mỗi cổ phần)** = Lợi nhuận sau thuế / Số cổ phiếu đang lưu hành
+### 2.3. Báo cáo lưu chuyển tiền tệ (Cash Flow Statement)
+**Khái niệm:** Phản ánh các luồng tiền vào và ra của doanh nghiệp trong kỳ kế toán, phân theo 3 hoạt động.
+**Ba hoạt động chính:**
+| Loại hoạt động | Nội dung | Ví dụ |
+|---------------|----------|-------|
+| **Hoạt động kinh doanh (CFFO)** | Liên quan đến SXKD chính | Thu tiền bán hàng, trả tiền mua hàng, trả lương, nộp thuế |
+| **Hoạt động đầu tư (CFFI)** | Mua sắm, thanh lý tài sản dài hạn | Mua TSCĐ, đầu tư chứng khoán dài hạn |
+| **Hoạt động tài chính (CFFF)** | Huy động và hoàn trả vốn | Phát hành cổ phiếu, vay nợ, trả nợ, trả cổ tức |
+**Hai phương pháp lập:**
+- **Phương pháp trực tiếp:** Phản ánh trực tiếp từng luồng thu chi tiền tệ
+- **Phương pháp gián tiếp:** Bắt đầu từ lợi nhuận sau thuế, điều chỉnh các khoản phi tiền mặt
+**Công thức gián tiếp:**
+CFFO = Lợi nhuận sau thuế + Khấu hao ± Thay đổi vốn lưu động
+### 2.4. Thuyết minh báo cáo tài chính
+Cung cấp thông tin bổ sung, giải thích chi tiết cho 3 báo cáo trên:
+- Chính sách kế toán áp dụng
+- Thông tin chi tiết về từng khoản mục
+- Các cam kết, nghĩa vụ tiềm tàng
+- Sự kiện sau ngày kết thúc kỳ kế toán
+## 3. Phân tích báo cáo tài chính
+### 3.1. Mục đích phân tích BCTC
+- Đánh giá thực trạng tài chính doanh nghiệp
+- Phát hiện điểm mạnh, điểm yếu trong hoạt động
+- Dự báo xu hướng tài chính trong tương lai
+- Ra quyết định đầu tư, tín dụng, quản lý
+### 3.2. Các phương pháp phân tích
+1. **Phân tích so sánh:** So sánh theo thời gian (ngang) và so với kế hoạch/ngành
+2. **Phân tích cơ cấu (phân tích dọc):** Tính tỷ trọng từng khoản mục
+3. **Phân tích xu hướng:** Theo dõi biến động qua nhiều năm
+4. **Phân tích hệ số tài chính (Ratio Analysis)**
+### 3.3. Hệ thống các chỉ số tài chính
+**A. Nhóm chỉ số thanh khoản (Liquidity Ratios)**
+| Chỉ số | Công thức | Ý nghĩa |
+|--------|-----------|---------|
+| Hệ số thanh toán hiện hành | TSNH / Nợ NH | ≥ 2: tốt |
+| Hệ số thanh toán nhanh | (TSNH - HTK) / Nợ NH | ≥ 1: tốt |
+| Hệ số thanh toán tức thời | Tiền / Nợ NH | Khả năng thanh toán ngay |
+**B. Nhóm chỉ số hoạt động (Activity Ratios)**
+| Chỉ số | Công thức | Ý nghĩa |
+|--------|-----------|---------|
+| Vòng quay hàng tồn kho | GVHB / HTK bình quân | Tốc độ tiêu thụ hàng |
+| Kỳ thu tiền bình quân | Phải thu / (Doanh thu / 360) | Thời gian thu hồi nợ |
+| Vòng quay tổng tài sản | Doanh thu / Tổng TS bình quân | Hiệu quả sử dụng TS |
+| Vòng quay vốn lưu động | Doanh thu / TSNH bình quân | Hiệu quả sử dụng VLĐ |
+**C. Nhóm chỉ số đòn bẩy tài chính (Leverage Ratios)**
+| Chỉ số | Công thức | Ý nghĩa |
+|--------|-----------|---------|
+| Hệ số nợ | Tổng nợ / Tổng TS | Mức độ sử dụng nợ |
+| Hệ số tự tài trợ | Vốn CSH / Tổng TS | Mức độ tự chủ tài chính |
+| Hệ số thanh toán lãi vay | EBIT / Lãi vay | Khả năng trả lãi |
+**D. Nhóm chỉ số sinh lời (Profitability Ratios)**
+| Chỉ số | Công thức | Ý nghĩa |
+|--------|-----------|---------|
+| ROS | Lợi nhuận sau thuế / Doanh thu | Tỷ suất sinh lời doanh thu |
+| ROA | Lợi nhuận sau thuế / Tổng TS bình quân | Tỷ suất sinh lời tổng tài sản |
+| ROE | Lợi nhuận sau thuế / Vốn CSH bình quân | Tỷ suất sinh lời vốn CSH |
+**E. Phương trình Dupont**
+ROE = ROA × Đòn bẩy tài chính
+ROE = (Lợi nhuận/Doanh thu) × (Doanh thu/Tổng TS) × (Tổng TS/Vốn CSH)
+ROE = ROS × Vòng quay TS × Hệ số đòn bẩy
+→ Phân tích nguyên nhân thay đổi ROE
+---
+# CHƯƠNG 4: QUẢN LÝ NGUỒN VỐN CỦA DOANH NGHIỆP
+## 1. Tổng quan về nguồn vốn của doanh nghiệp
+### 1.1. Khái niệm vốn kinh doanh
+**Đặc trưng của vốn kinh doanh:**
+- Vốn phải đại diện cho một lượng tài sản nhất định
+- Vốn được vận động, sinh lời, bảo toàn và phát triển
+- Vốn phải được tập trung, tích tụ đến một lượng nhất định mới phát huy tác dụng
+- Vốn có giá trị về mặt thời gian
+### 1.2. Phân loại vốn theo nguồn hình thành
+**A. Vốn chủ sở hữu (Equity)**
+Là phần vốn thuộc sở hữu của chủ doanh nghiệp, không phải hoàn trả.
+Nguồn hình thành:
+- Vốn góp ban đầu của chủ sở hữu (vốn điều lệ)
+- Lợi nhuận để lại tái đầu tư
+- Phát hành thêm cổ phiếu (đối với CTCP)
+- Vốn từ đánh giá lại tài sản, nhận biếu tặng
+**B. Nợ phải trả (Debt / Liabilities)**
+Là nguồn vốn doanh nghiệp huy động từ bên ngoài, phải hoàn trả theo cam kết.
+Phân loại:
+- **Nợ ngắn hạn:** Kỳ hạn ≤ 1 năm (vay ngân hàng ngắn hạn, phải trả nhà cung cấp, thuế phải nộp...)
+- **Nợ dài hạn:** Kỳ hạn > 1 năm (vay dài hạn, phát hành trái phiếu, thuê tài chính...)
+## 2. Quản lý vốn lưu động (Working Capital Management)
+### 2.1. Khái niệm và thành phần
+**Thành phần tài sản ngắn hạn:**
+- Tiền và các khoản tương đương tiền
+- Đầu tư tài chính ngắn hạn
+- Các khoản phải thu ngắn hạn
+- Hàng tồn kho
+- Tài sản ngắn hạn khác
+### 2.2. Vốn lưu động ròng (Net Working Capital - NWC)
+VLĐ ròng = Tài sản ngắn hạn - Nợ ngắn hạn
+         = Nguồn vốn dài hạn - Tài sản dài hạn
+- NWC > 0: Nguồn vốn dài hạn tài trợ một phần TSNH → an toàn
+- NWC < 0: Rủi ro thanh khoản cao
+### 2.3. Xác định nhu cầu vốn lưu động
+**Phương pháp trực tiếp:**
+Nhu cầu VLĐ = Nhu cầu VLĐ dự trữ + Nhu cầu VLĐ trong SX + Nhu cầu VLĐ lưu thông
+**Phương pháp gián tiếp (theo doanh thu):**
+Nhu cầu VLĐ kỳ kế hoạch = Nhu cầu VLĐ kỳ trước × (1 + % tăng DT) × (1 - % tiết kiệm VLĐ)
+### 2.4. Quản lý từng thành phần VLĐ
+**A. Quản lý tiền mặt**
+- Xác định mức tiền mặt tối ưu (Mô hình Baumol, Mô hình Miller-Orr)
+- Nguyên tắc: Thu tiền nhanh, chi tiền chậm
+- Quản lý ngân quỹ: Lập kế hoạch thu chi tiền hàng tháng/quý
+**B. Quản lý các khoản phải thu**
+- Chính sách tín dụng thương mại: Điều khoản bán hàng, tiêu chuẩn tín dụng, chính sách thu hồi nợ
+- Các chỉ tiêu đánh giá: Kỳ thu tiền bình quân, tỷ lệ nợ xấu
+- Phân tích 5C: Character (tư cách), Capacity (năng lực), Capital (vốn), Collateral (tài sản đảm bảo), Conditions (điều kiện)
+**C. Quản lý hàng tồn kho**
+- **Mô hình EOQ (Economic Order Quantity) - Mô hình lượng đặt hàng kinh tế:**
+EOQ = √(2 × D × S / H)
+  - D: Nhu cầu hàng tồn kho cả năm
+  - S: Chi phí mỗi lần đặt hàng
+  - H: Chi phí lưu giữ một đơn vị hàng/năm
+- **Hệ thống JIT (Just-In-Time):** Giảm tối thiểu hàng tồn kho
+- **Phương pháp ABC:** Phân loại và kiểm soát HTK theo mức độ quan trọng
+### 2.5. Đánh giá hiệu quả sử dụng VLĐ
+| Chỉ tiêu | Công thức | Ý nghĩa |
+|----------|-----------|---------|
+| Vòng quay VLĐ (L) | Doanh thu thuần / VLĐ bình quân | Số vòng quay VLĐ trong kỳ |
+| Kỳ luân chuyển VLĐ (K) | 360 / L | Số ngày một vòng quay |
+| Mức tiết kiệm VLĐ | VLĐ tiết kiệm = (K₁ - K₀) × DT₁ / 360 | Vốn tiết kiệm/lãng phí |
+## 3. Quản lý vốn cố định (Fixed Capital Management)
+### 3.1. Khái niệm và đặc điểm
+**Đặc điểm của VCĐ:**
+- Tham gia nhiều chu kỳ SXKD
+- Giá trị được chuyển dịch dần vào sản phẩm thông qua khấu hao
+- Hình thái hiện vật được bảo toàn trong suốt quá trình sử dụng
+### 3.2. Tài sản cố định (TSCĐ)
+**Tiêu chuẩn ghi nhận TSCĐ (theo VAS và Thông tư 45):**
+- Chắc chắn thu được lợi ích kinh tế trong tương lai
+- Nguyên giá xác định được một cách đáng tin cậy
+- Thời gian sử dụng từ 1 năm trở lên
+- Giá trị từ 30 triệu đồng trở lên (theo quy định hiện hành)
+**Phân loại TSCĐ:**
+- **Theo hình thái:** TSCĐ hữu hình, TSCĐ vô hình
+- **Theo mục đích sử dụng:** TSCĐ dùng trong SXKD, TSCĐ phúc lợi, TSCĐ không cần dùng
+- **Theo quyền sở hữu:** TSCĐ tự có, TSCĐ thuê tài chính
+### 3.3. Khấu hao tài sản cố định
+**Khái niệm:** Khấu hao là việc phân bổ có hệ thống nguyên giá của TSCĐ vào chi phí SXKD qua các kỳ sử dụng.
+**Ba phương pháp khấu hao:**
+**A. Phương pháp khấu hao đường thẳng (Linear/Straight-line)**
+Mức KH hàng năm = Nguyên giá / Thời gian sử dụng
+Tỷ lệ KH = 1 / Thời gian sử dụng × 100%
+- Ưu điểm: Đơn giản, chi phí ổn định
+- Nhược điểm: Không phản ánh mức độ sử dụng thực tế
+**B. Phương pháp khấu hao theo số dư giảm dần có điều chỉnh**
+Mức KH hàng năm = Giá trị còn lại × Tỷ lệ KH nhanh
+Tỷ lệ KH nhanh = Tỷ lệ KH thẳng × Hệ số điều chỉnh (1,5 hoặc 2)
+- Ưu điểm: Thu hồi vốn nhanh, phù hợp TSCĐ lạc hậu nhanh về công nghệ
+**C. Phương pháp khấu hao theo số lượng sản phẩm**
+Mức KH đơn vị = Nguyên giá / Tổng sản lượng dự kiến
+Mức KH kỳ = Mức KH đơn vị × Sản lượng thực tế kỳ đó
+- Phù hợp với TSCĐ có thể đo lường mức độ sử dụng qua sản lượng
+### 3.4. Đánh giá TSCĐ
+- **Nguyên giá (Giá trị ban đầu - Historical Cost):** Toàn bộ chi phí để có và đưa TSCĐ vào sử dụng
+- **Giá trị còn lại (Net Book Value):** Nguyên giá - Khấu hao lũy kế
+- **Giá trị thanh lý:** Giá trị thu hồi khi thanh lý TSCĐ
+- **Đánh giá lại TSCĐ:** Theo giá trị thị trường hoặc theo quyết định của cơ quan có thẩm quyền
+### 3.5. Đánh giá hiệu quả sử dụng VCĐ
+| Chỉ tiêu | Công thức | Ý nghĩa |
+|----------|-----------|---------|
+| Hiệu suất sử dụng VCĐ | Doanh thu / VCĐ bình quân | 1đ VCĐ tạo ra bao nhiêu đ DT |
+| Hàm lượng VCĐ | VCĐ bình quân / Doanh thu | 1đ DT cần bao nhiêu đ VCĐ |
+| Tỷ suất lợi nhuận VCĐ | Lợi nhuận / VCĐ bình quân | 1đ VCĐ tạo ra bao nhiêu đ LN |
+## 4. Cơ cấu vốn và chi phí sử dụng vốn
+### 4.1. Cơ cấu vốn (Capital Structure)
+**Các nhân tố ảnh hưởng đến cơ cấu vốn:**
+- Đặc điểm ngành kinh doanh
+- Rủi ro kinh doanh
+- Thuế suất thuế TNDN
+- Tình hình tài chính doanh nghiệp
+- Tâm lý, quan điểm của ban quản lý
+### 4.2. Chi phí sử dụng vốn
+**A. Chi phí sử dụng nợ vay (Kd)**
+Kd (sau thuế) = Lãi suất vay × (1 - Thuế suất TNDN)
+→ Lãi vay được khấu trừ thuế → chi phí thực thấp hơn lãi suất danh nghĩa
+**B. Chi phí sử dụng vốn cổ phần thường (Ke)**
+- **Mô hình CAPM:**
+Ke = Rf + β × (Rm - Rf)
+  - Rf: Lãi suất phi rủi ro
+  - β: Hệ số beta (rủi ro hệ thống)
+  - (Rm - Rf): Phần bù rủi ro thị trường
+- **Mô hình tăng trưởng cổ tức (Gordon):**
+Ke = D₁/P₀ + g
+  - D₁: Cổ tức năm tới
+  - P₀: Giá cổ phiếu hiện tại
+  - g: Tốc độ tăng trưởng cổ tức
+**C. Chi phí sử dụng vốn bình quân gia quyền (WACC)**
+WACC = Kd × (D/V) × (1-T) + Ke × (E/V)
+- D: Giá trị nợ; E: Giá trị vốn CSH; V = D + E
+- T: Thuế suất TNDN
+**Ý nghĩa WACC:** Là tỷ suất sinh lời tối thiểu mà dự án đầu tư cần đạt được để tạo giá trị cho doanh nghiệp.
+### 4.3. Lý thuyết cơ cấu vốn
+**Lý thuyết MM (Modigliani - Miller):**
+- **Không có thuế:** Cơ cấu vốn không ảnh hưởng đến giá trị doanh nghiệp
+- **Có thuế:** Doanh nghiệp nên vay nợ tối đa vì lợi ích tấm lá chắn thuế
+**Lý thuyết đánh đổi (Trade-off Theory):**
+Giá trị DN có nợ = Giá trị DN không nợ + PV(Tấm lá chắn thuế) - PV(Chi phí kiệt quệ TC)
+→ Tồn tại cơ cấu vốn tối ưu, cân bằng giữa lợi ích thuế và chi phí kiệt quệ tài chính.
+## 5. Các nguồn tài trợ dài hạn
+### 5.1. Nguồn vốn bên trong (Internal Sources)
+- Lợi nhuận giữ lại để tái đầu tư
+- Khấu hao TSCĐ (quỹ khấu hao)
+- Thanh lý, nhượng bán tài sản không cần dùng
+### 5.2. Nguồn vốn bên ngoài (External Sources)
+**A. Vay tín dụng ngân hàng dài hạn**
+- Ưu điểm: Linh hoạt, không pha loãng quyền sở hữu
+- Nhược điểm: Phải trả lãi, có tài sản đảm bảo, tăng rủi ro tài chính
+**B. Phát hành trái phiếu (Bond Issuance)**
+- Trái phiếu: Chứng chỉ nợ, doanh nghiệp huy động vốn vay dài hạn
+- Lãi suất trái phiếu (coupon rate) cố định hoặc biến động
+- Đáo hạn: Phải hoàn trả mệnh giá
+**C. Phát hành cổ phiếu (Stock Issuance - chỉ CTCP)**
+- **Cổ phiếu thường (Common Stock):** Quyền biểu quyết, cổ tức không cố định
+- **Cổ phiếu ưu đãi (Preferred Stock):** Cổ tức cố định, ưu tiên thanh toán nhưng không có quyền biểu quyết
+**D. Thuê tài chính (Financial Leasing)**
+- Thuê dài hạn, thực chất là hình thức tài trợ vốn
+- Tài sản thuê được hạch toán vào bảng CĐKT của bên thuê
+- So sánh với thuê hoạt động (Operating Lease): Ngắn hạn, không chuyển giao rủi ro
+### 5.3. So sánh các nguồn tài trợ
+| Tiêu chí | Vay ngân hàng | Phát hành trái phiếu | Phát hành cổ phiếu |
+|---------|--------------|---------------------|-------------------|
+| Chi phí | Lãi suất vay | Lãi coupon | Cổ tức + kỳ vọng tăng giá |
+| Ưu đãi thuế | Có | Có | Không |
+| Nghĩa vụ hoàn trả | Bắt buộc | Bắt buộc | Không bắt buộc |
+| Ảnh hưởng quyền kiểm soát | Không | Không | Có (pha loãng) |
+| Rủi ro tài chính | Tăng | Tăng | Không tăng |
+## 6. Chính sách cổ tức
+### 6.1. Khái niệm và ý nghĩa
+**Chính sách cổ tức** liên quan đến quyết định: Phân phối bao nhiêu % lợi nhuận cho cổ đông và giữ lại bao nhiêu để tái đầu tư.
+### 6.2. Các hình thức trả cổ tức
+- **Trả bằng tiền mặt:** Phổ biến nhất
+- **Trả bằng cổ phiếu:** Tăng số lượng cổ phiếu, không dùng tiền mặt
+- **Mua lại cổ phiếu:** Tăng EPS, tín hiệu tích cực đến thị trường
+### 6.3. Các lý thuyết về chính sách cổ tức
+- **Lý thuyết MM (không có thuế và thông tin bất cân xứng):** Chính sách cổ tức không ảnh hưởng đến giá trị DN
+- **Lý thuyết "Chim trong tay" (Bird-in-the-hand):** Nhà đầu tư ưa thích cổ tức tiền mặt hơn lợi vốn
+- **Lý thuyết tín hiệu:** Tăng cổ tức → tín hiệu tích cực về triển vọng tương lai
+- **Hiệu ứng khách hàng:** Mỗi nhóm nhà đầu tư có sở thích cổ tức khác nhau
